@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { MapPin, Phone, MessageCircle } from 'lucide-react';
-import { COMPANY_NAME, PHONE_DISPLAY } from '@/app/lib/constants';
+import { COMPANY_NAME, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/app/lib/constants';
 import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 
 export function Footer() {
@@ -39,8 +39,15 @@ export function Footer() {
                 <span>Atendimento local e viagens</span>
               </li>
               <li className="flex items-center gap-2 text-sm font-medium text-secondary">
-                <MessageCircle className="h-4 w-4" />
-                <span>Orçamento via WhatsApp</span>
+                <a 
+                  href={`https://wa.me/${WHATSAPP_NUMBER}`} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 hover:underline"
+                >
+                  <MessageCircle className="h-4 w-4" />
+                  <span>Orçamento via WhatsApp</span>
+                </a>
               </li>
             </ul>
           </div>

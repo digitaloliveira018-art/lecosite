@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { Truck, Ruler, Box, MapPin, Eye, ChevronRight, HelpCircle } from 'lucide-react';
+import { Truck, Ruler, Eye, HelpCircle } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -23,6 +23,11 @@ import {
 import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 
 export function ServiceCards() {
+  const getImage = (id: string) => {
+    const found = PlaceHolderImages?.find(img => img.id === id);
+    return found?.imageUrl || `https://picsum.photos/seed/${id}/800/600`;
+  };
+
   const trucks = [
     {
       id: "iveco",
@@ -35,11 +40,7 @@ export function ServiceCards() {
       },
       description: "O Iveco é indicado para mudanças residenciais, transporte de móveis maiores, eletrodomésticos, caixas e serviços que exigem mais espaço interno. É uma ótima opção para quem precisa transportar vários itens de uma só vez com segurança e organização.",
       benefits: ["Maior capacidade", "Ideal para mudanças", "Bom para móveis e caixas", "Fretes locais e viagens"],
-      images: [
-        PlaceHolderImages?.find(img => img.id === 'iveco-1')?.imageUrl || "",
-        PlaceHolderImages?.find(img => img.id === 'iveco-2')?.imageUrl || "",
-        PlaceHolderImages?.find(img => img.id === 'iveco-3')?.imageUrl || "",
-      ]
+      images: [getImage('iveco-1'), getImage('iveco-2'), getImage('iveco-3')]
     },
     {
       id: "sprinter",
@@ -52,11 +53,7 @@ export function ServiceCards() {
       },
       description: "A Sprinter é ideal para fretes menores, transporte de poucos móveis, eletrodomésticos, compras grandes, caixas e entregas mais rápidas. Por ser mais compacta, é uma ótima opção para locais com acesso mais simples e serviços do dia a dia.",
       benefits: ["Fretes rápidos", "Poucos itens", "Mais compacta", "Ótima para o dia a dia"],
-      images: [
-        PlaceHolderImages?.find(img => img.id === 'sprinter-1')?.imageUrl || "",
-        PlaceHolderImages?.find(img => img.id === 'sprinter-2')?.imageUrl || "",
-        PlaceHolderImages?.find(img => img.id === 'sprinter-3')?.imageUrl || "",
-      ]
+      images: [getImage('sprinter-1'), getImage('sprinter-2'), getImage('sprinter-3')]
     }
   ];
 
