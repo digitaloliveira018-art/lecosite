@@ -32,7 +32,7 @@ export function Footer() {
             <ul className="space-y-2">
               <li className="flex items-center gap-2 text-sm font-medium text-secondary">
                 <Phone className="h-4 w-4" />
-                <span>(32) 99114-5249</span>
+                <span>(32) 99166-0242</span>
               </li>
               <li className="flex items-center gap-2 text-sm font-medium text-secondary">
                 <MapPin className="h-4 w-4" />
