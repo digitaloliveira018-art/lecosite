@@ -1,5 +1,4 @@
-
-"use client"
+"use client";
 
 import { useState, useEffect } from 'react';
 import { useSearchParams } from 'next/navigation';
@@ -65,9 +64,11 @@ export function BookingQuiz() {
   const searchParams = useSearchParams();
 
   useEffect(() => {
-    const caminhao = searchParams.get('caminhao');
-    if (caminhao) {
-      setFormData(prev => ({ ...prev, preferredTruck: caminhao }));
+    if (typeof window !== "undefined") {
+      const caminhao = searchParams.get('caminhao');
+      if (caminhao) {
+        setFormData(prev => ({ ...prev, preferredTruck: caminhao }));
+      }
     }
   }, [searchParams]);
 
@@ -145,7 +146,9 @@ Aguardo o retorno com o orçamento. Obrigado!`;
   const handleSendWhatsApp = () => {
     const message = generateMessage();
     const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-    window.open(whatsappUrl, '_blank');
+    if (typeof window !== "undefined") {
+      window.open(whatsappUrl, '_blank');
+    }
   };
 
   return (
