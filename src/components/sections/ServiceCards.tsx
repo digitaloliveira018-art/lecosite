@@ -36,9 +36,9 @@ export function ServiceCards() {
       description: "O Iveco é indicado para mudanças residenciais, transporte de móveis maiores, eletrodomésticos, caixas e serviços que exigem mais espaço interno. É uma ótima opção para quem precisa transportar vários itens de uma só vez com segurança e organização.",
       benefits: ["Maior capacidade", "Ideal para mudanças", "Bom para móveis e caixas", "Fretes locais e viagens"],
       images: [
-        PlaceHolderImages.find(img => img.id === 'iveco-1')?.imageUrl || "",
-        PlaceHolderImages.find(img => img.id === 'iveco-2')?.imageUrl || "",
-        PlaceHolderImages.find(img => img.id === 'iveco-3')?.imageUrl || "",
+        PlaceHolderImages?.find(img => img.id === 'iveco-1')?.imageUrl || "",
+        PlaceHolderImages?.find(img => img.id === 'iveco-2')?.imageUrl || "",
+        PlaceHolderImages?.find(img => img.id === 'iveco-3')?.imageUrl || "",
       ]
     },
     {
@@ -53,9 +53,9 @@ export function ServiceCards() {
       description: "A Sprinter é ideal para fretes menores, transporte de poucos móveis, eletrodomésticos, compras grandes, caixas e entregas mais rápidas. Por ser mais compacta, é uma ótima opção para locais com acesso mais simples e serviços do dia a dia.",
       benefits: ["Fretes rápidos", "Poucos itens", "Mais compacta", "Ótima para o dia a dia"],
       images: [
-        PlaceHolderImages.find(img => img.id === 'sprinter-1')?.imageUrl || "",
-        PlaceHolderImages.find(img => img.id === 'sprinter-2')?.imageUrl || "",
-        PlaceHolderImages.find(img => img.id === 'sprinter-3')?.imageUrl || "",
+        PlaceHolderImages?.find(img => img.id === 'sprinter-1')?.imageUrl || "",
+        PlaceHolderImages?.find(img => img.id === 'sprinter-2')?.imageUrl || "",
+        PlaceHolderImages?.find(img => img.id === 'sprinter-3')?.imageUrl || "",
       ]
     }
   ];

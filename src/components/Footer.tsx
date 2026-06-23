@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { MapPin, Phone, MessageCircle } from 'lucide-react';
-import { COMPANY_NAME } from '@/app/lib/constants';
+import { COMPANY_NAME, PHONE_DISPLAY } from '@/app/lib/constants';
 import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 
 export function Footer() {
@@ -32,7 +32,7 @@ export function Footer() {
             <ul className="space-y-2">
               <li className="flex items-center gap-2 text-sm font-medium text-secondary">
                 <Phone className="h-4 w-4" />
-                <span>(32) 99166-0242</span>
+                <span>{PHONE_DISPLAY}</span>
               </li>
               <li className="flex items-center gap-2 text-sm font-medium text-secondary">
                 <MapPin className="h-4 w-4" />

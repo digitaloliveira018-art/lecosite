@@ -7,5 +7,5 @@ export type ImagePlaceholder = {
   imageHint: string;
 };
 
-// Garantindo que a exportação seja segura mesmo se o JSON estiver vazio ou malformado
-export const PlaceHolderImages: ImagePlaceholder[] = data?.placeholderImages || [];
+// Garantindo que a exportação seja sempre um array, mesmo em caso de falha no carregamento do JSON
+export const PlaceHolderImages: ImagePlaceholder[] = (data as any)?.placeholderImages || [];
